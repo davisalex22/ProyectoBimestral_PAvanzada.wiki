@@ -1,5 +1,6 @@
 # Proyecto Bimestral Programación Avanzada
-![](https://www.bing.com/images/search?view=detailV2&ccid=TOw6pz9Z&id=D6C8298976170036325174777DC531D2DDF73AB2&thid=OIP.TOw6pz9ZrIdxwznhmuUNEQHaNz&mediaurl=http%3a%2f%2fwww.utpl.edu.ec%2fmanual_imagen%2fimages%2fvertical%2fUTPL-INSTITUCIONAL-FC.png&exph=613&expw=329&q=sello+utpl&simid=608012020053576089&ck=5E7BD11AC2483E756197B1A66B92C6ED&selectedindex=0&ajaxhist=0&first=1&scenario=ImageHoverTitle)
+
+
 
 ### Integrantes del grupo:
 * Erick Gonzalo Jaramillo Soto
