@@ -1,6 +1,6 @@
 # Proyecto Bimestral Programación Avanzada
 
-![]( <https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/UTPL.jpg class = "center>)
+![]( <https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/UTPL.jpg class = "center">)
 
 <img src = "Images/UTPL.jpg" class ="center>
 
