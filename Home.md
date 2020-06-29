@@ -1,5 +1,7 @@
 # Proyecto Bimestral Programación Avanzada
-![](https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/UTPL.jpg)
+<p align="center">
+  <https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/UTPL.jpg>
+</p>
 
 ### Integrantes del grupo:
 * Erick Gonzalo Jaramillo Soto
