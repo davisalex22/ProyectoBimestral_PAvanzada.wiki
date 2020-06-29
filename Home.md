@@ -2,6 +2,8 @@
 
 ![]( <https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/UTPL.jpg>)
 
+<img src = "Images/UTPL.jpg" class ="center>
+
 ### Integrantes del grupo:
 * Erick Gonzalo Jaramillo Soto
 * David Andrés Pillco Yaruquí
