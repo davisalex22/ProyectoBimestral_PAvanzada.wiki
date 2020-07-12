@@ -63,7 +63,7 @@ Apache Spark está especialmente diseñado para su implementación en big data y
 <H2 align="center">Apache Zeppelin</H2>
 <div align="center"><img src="https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/Zepellin.png" width="300" height="200"></div>
 
-Apache Zeppelin es una más que buena solución para poder implimentar visualizaciones de analítica de datos como web notebook. Es decir, podremos generar a partir de su webserver un Dashboard con nuestras analíticas o, también, en formato embedded dentro de nuestras própias aplicaciones.
+Apache Zeppelin es una más que buena solución para poder implimentar visualizaciones de analítica de datos como web notebook. Es decir, podremos generar a partir de su webserver un Dashboard con nuestras analíticas o, también, en formato embedded dentro de nuestras própias aplicaciones.(Vivas, 2017)
 ### Apache Zeppelin ofrece diversas ventajas como son:
 * Máxima Simplicidad: Permite, de una forma muy intuitiva, manejar conexiones de datos, rápidas, con fuentes de datos en Hive, HBae, etc… o SQL más tradicional como PostgreSQL o MySQL. Para entonces contruir aplicaciones muy rápidamente, visualmente y que poder compartirlas rápidamente.
 * Agnóstico del lenguaje: Gracias a una gran disponibilidad de plugins o interpreter, podremos hacer múltiples acoplaciones que bvan a hacer más grande nuestra solución.
@@ -73,6 +73,9 @@ Apache Zeppelin es una más que buena solución para poder implimentar visualiza
 * Universidad de Barcelona. (s.f.). Análsis Exploratorio de Datos. Obtenido de http://www.ub.edu/aplica_infor/spss/cap2-3.htm
 * Moraleja, M.(2018). Apache Spark: Introducción, qué es y cómo funciona. Recuperado de  https://www.icemd.com/digital-knowledge/articulos/apache-spark-introduccion-que-es-y-como-funciona/
 * Sierra, Y. (2018). Inicio¿Qué es Spark y cómo revoluciona al Big Data y al Mach... Obtenido de https://blog.mdcloud.es/que-es-spark-big-data-y-machine-learning/
+* Vivas, J. (2017). Apache Zeppelin, analítica rápida y simple para nuestras aplicaciones. https://www.theninjacto.xyz/Apache-Zeppelin-analitica-para-nuestras-aplicaciones/.
+
+
 
 
 
