@@ -66,7 +66,7 @@ Apache Spark está especialmente diseñado para su implementación en big data y
 Apache Zeppelin es una más que buena solución para poder implimentar visualizaciones de analítica de datos como web notebook. Es decir, podremos generar a partir de su webserver un Dashboard con nuestras analíticas o, también, en formato embedded dentro de nuestras própias aplicaciones.(Vivas, 2017)
 ### Apache Zeppelin ofrece diversas ventajas como son:
 * Máxima Simplicidad: Permite, de una forma muy intuitiva, manejar conexiones de datos, rápidas, con fuentes de datos en Hive, HBae, etc… o SQL más tradicional como PostgreSQL o MySQL. Para entonces contruir aplicaciones muy rápidamente, visualmente y que poder compartirlas rápidamente.
-* Agnóstico del lenguaje: Gracias a una gran disponibilidad de plugins o interpreter, podremos hacer múltiples acoplaciones que bvan a hacer más grande nuestra solución.
+* Diagnóstico del lenguaje: Gracias a una gran disponibilidad de plugins o interpreter, podremos hacer múltiples acoplaciones que bvan a hacer más grande nuestra solución.
 * Interfaz sobre Bootstrap y AngularJS: Visualmente es muy agradable y tiene una facilidad para poder adecuarlo todavía más a nuestras preferencias, aunque, los usuarios que lo visualizen también podrán hacer los cambios que requieran para adecuarlo todavía más.
 ### Bibliografía
 * Oracle. (2020). Qué es Big data. Obtenido de https://www.oracle.com/mx/big-data/what-is-big-data.html
