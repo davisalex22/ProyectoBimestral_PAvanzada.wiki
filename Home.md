@@ -151,6 +151,8 @@ Sin embargo, no es tan simple como adornar un gráfico para que se vea mejor o p
 * Moraleja, M.(2018). Apache Spark: Introducción, qué es y cómo funciona. Recuperado de  https://www.icemd.com/digital-knowledge/articulos/apache-spark-introduccion-que-es-y-como-funciona/
 * Sierra, Y. (2018). Inicio¿Qué es Spark y cómo revoluciona al Big Data y al Mach... Obtenido de https://blog.mdcloud.es/que-es-spark-big-data-y-machine-learning/
 * Vivas, J. (2017). Apache Zeppelin, analítica rápida y simple para nuestras aplicaciones. https://www.theninjacto.xyz/Apache-Zeppelin-analitica-para-nuestras-aplicaciones/.
+* Sena, M. (2018). Comenzar con Scala. Obtenido de https://medium.com/techwomenc/comenzar-con-scala-6067ea0f358d
+
 
 
 
