@@ -43,17 +43,6 @@ Scala es puramente orientado a objetos en el sentido de que todo “valor” es 
 
 * **Scala es funcional**
 A pesar de que el paradigma funcional fue mayormente usado en el sector de investigación y la academia y no para la industria, actualmente a la programación funcional se le ha tomado interés en varios lenguajes de programación, pues parte de sus características han tomado valor en la solución de problemas actuales.
-
-
-
-
-## Estructura de un dataframe
-Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
-
-
-
-`
-
 ## Qué es una análisis exploratorio de datos
 
 El análisis exploratorio tiene como objetivo identificar y representar la población de la cual proceden los datos muestrales. Dicho análisis se basa en gráficos y estadísticos que permiten explorar la distribución identificando características tales como: valores atípicos o outliers, saltos o discontinuidades, concentraciones de valores, forma de la distribución, etc. Por otra parte, este análisis se puede realizar sobre todos los casos conjuntamente o de forma separada por grupos. En este último caso los gráficos y estadísticos permiten identificar si los datos proceden de una o varias poblaciones, considerando la variable que determina los grupos como factor diferenciador de las poblaciones. También permite comprobar, mediante técnicas gráficas y contrastes no paramétricos, si los datos han sido extraídos de una población con distribución aproximadamente normal.(Universidad de Barcelona, s.f.)
@@ -88,11 +77,14 @@ Apache Zeppelin es una más que buena solución para poder implimentar visualiza
 * Máxima Simplicidad: Permite, de una forma muy intuitiva, manejar conexiones de datos, rápidas, con fuentes de datos en Hive, HBae, etc… o SQL más tradicional como PostgreSQL o MySQL. Para entonces contruir aplicaciones muy rápidamente, visualmente y que poder compartirlas rápidamente.
 * Diagnóstico del lenguaje: Gracias a una gran disponibilidad de plugins o interpreter, podremos hacer múltiples acoplaciones que bvan a hacer más grande nuestra solución.
 * Interfaz sobre Bootstrap y AngularJS: Visualmente es muy agradable y tiene una facilidad para poder adecuarlo todavía más a nuestras preferencias, aunque, los usuarios que lo visualizen también podrán hacer los cambios que requieran para adecuarlo todavía más.
+
+## Estructura de un dataframe
+Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
+## Estructura de un dataframe
+Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
 <pre>
 <code>
- `import org.apache.spark.sql.types._
-
-
+import org.apache.spark.sql.types._
 val myDataSchema = StructType(
     Array(
         StructField("id_persona", DecimalType(26, 0), true), 
