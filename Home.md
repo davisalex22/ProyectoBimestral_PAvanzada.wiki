@@ -92,6 +92,18 @@ val myDataSchema = StructType(
     ));
 </code>
 </pre>
+<pre>
+<code>
+val data = spark
+	  .read
+	  .option("inferSchema","true")
+	  .option("header","true")
+	  .option("delimiter","\t")
+	  .csv("/home/davisalex22/Datos_ENEMDU_PEA_v2.csv")
+</code>
+</pre>
+
+
 ##  **Vizualización de datos**
 
 
