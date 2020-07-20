@@ -71,6 +71,7 @@ Apache Zeppelin es una más que buena solución para poder implimentar visualiza
 
 ##  **Vizualización de datos**
 
+<div align="center"><img src="https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/UTPL.jpg" width="400" height="200"></div>
 
 La visualización de datos es la representación gráfica de información y datos. Al utilizar elementos visuales como cuadros, gráficos y mapas, las herramientas de visualización de datos proporcionan una manera accesible de ver y comprender tendencias, valores atípicos y patrones en los datos.
 
