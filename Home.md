@@ -38,6 +38,8 @@ Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente
 
 
 `import org.apache.spark.sql.types._
+
+
 val myDataSchema = StructType(
     Array(
         StructField("id_persona", DecimalType(26, 0), true), 
