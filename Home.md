@@ -112,11 +112,10 @@ Apache Zeppelin es una más que buena solución para poder implimentar visualiza
 * Interfaz sobre Bootstrap y AngularJS: Visualmente es muy agradable y tiene una facilidad para poder adecuarlo todavía más a nuestras preferencias, aunque, los usuarios que lo visualizen también podrán hacer los cambios que requieran para adecuarlo todavía más.
 <pre>
 <code>
-    <?php
-    if (a = b){
+     if (a = b){
         echo "Usar la etiqueta code mola";
     }
-    ?>
+ 
 </code>
 </pre>
 ##  **Vizualización de datos**
