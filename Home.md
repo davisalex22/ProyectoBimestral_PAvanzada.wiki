@@ -51,29 +51,7 @@ A pesar de que el paradigma funcional fue mayormente usado en el sector de inves
 Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
 
 
-`import org.apache.spark.sql.types._
 
-
-val myDataSchema = StructType(
-    Array(
-        StructField("id_persona", DecimalType(26, 0), true), 
-        StructField("anio", IntegerType, true), 
-        StructField("mes", IntegerType, true), 
-        StructField("provincia", IntegerType, true), 
-        StructField("canton", IntegerType, true), 
-        StructField("area", StringType, true), 
-        StructField("genero", StringType, true), 
-        StructField("edad", IntegerType, true), 
-        StructField("estado_civil", StringType, true), 
-        StructField("nivel_de_instruccion", StringType, true), 
-        StructField("etnia", StringType, true), 
-        StructField("ingreso_laboral", IntegerType, true), 
-        StructField("condicion_actividad", StringType, true), 
-        StructField("sectorizacion", StringType, true), 
-        StructField("grupo_ocupacion", StringType, true), 
-        StructField("rama_actividad", StringType, true), 
-        StructField("factor_expansion", DoubleType, true)
-    ));
 `
 
 ## Qué es una análisis exploratorio de datos
@@ -112,10 +90,29 @@ Apache Zeppelin es una más que buena solución para poder implimentar visualiza
 * Interfaz sobre Bootstrap y AngularJS: Visualmente es muy agradable y tiene una facilidad para poder adecuarlo todavía más a nuestras preferencias, aunque, los usuarios que lo visualizen también podrán hacer los cambios que requieran para adecuarlo todavía más.
 <pre>
 <code>
-     if (a = b){
-        echo "Usar la etiqueta code mola";
-    }
- 
+ `import org.apache.spark.sql.types._
+
+
+val myDataSchema = StructType(
+    Array(
+        StructField("id_persona", DecimalType(26, 0), true), 
+        StructField("anio", IntegerType, true), 
+        StructField("mes", IntegerType, true), 
+        StructField("provincia", IntegerType, true), 
+        StructField("canton", IntegerType, true), 
+        StructField("area", StringType, true), 
+        StructField("genero", StringType, true), 
+        StructField("edad", IntegerType, true), 
+        StructField("estado_civil", StringType, true), 
+        StructField("nivel_de_instruccion", StringType, true), 
+        StructField("etnia", StringType, true), 
+        StructField("ingreso_laboral", IntegerType, true), 
+        StructField("condicion_actividad", StringType, true), 
+        StructField("sectorizacion", StringType, true), 
+        StructField("grupo_ocupacion", StringType, true), 
+        StructField("rama_actividad", StringType, true), 
+        StructField("factor_expansion", DoubleType, true)
+    ));
 </code>
 </pre>
 ##  **Vizualización de datos**
