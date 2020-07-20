@@ -174,7 +174,7 @@ val estCivil = data.withColumnRenamed("estado_civil", "estadoCivil")
 data2.select("estadoCivil").distinct.show
 </pre>
 </code>
-* **Un DataFrame es inmutable**, es decir no puede cambiar un valor, es por ello, que la acción anterior genera una nuevo DataFrame que en este caso se llama data2 y la segunda sentencia se utiliza para mostrar que en realidad se hizo el cambio.
+ **Un DataFrame es inmutable**, es decir no puede cambiar un valor, es por ello, que la acción anterior genera una nuevo DataFrame que en este caso se llama data2 y la segunda sentencia se utiliza para mostrar que en realidad se hizo el cambio.
 
 
 Para agregar columnas se puede utilzar la sentencia que ya se usó anteriormente, aquí el ejemplo adaptada para el DataFrame data2:
@@ -221,6 +221,7 @@ Sin embargo, no es tan simple como adornar un gráfico para que se vea mejor o p
 * Sierra, Y. (2018). Inicio¿Qué es Spark y cómo revoluciona al Big Data y al Mach... Obtenido de https://blog.mdcloud.es/que-es-spark-big-data-y-machine-learning/
 * Vivas, J. (2017). Apache Zeppelin, analítica rápida y simple para nuestras aplicaciones. https://www.theninjacto.xyz/Apache-Zeppelin-analitica-para-nuestras-aplicaciones/.
 * Sena, M. (2018). Comenzar con Scala. Obtenido de https://medium.com/techwomenc/comenzar-con-scala-6067ea0f358d
+* Lopez, J. (2020). Transformaciones, Acciones y evaluación diferida. Recuperado de. https://gist.github.com/jorgaf/7a1e91616f7b9e947a425554cb4a5303
 
 
 
