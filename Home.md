@@ -35,6 +35,8 @@ El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y uti
 
 ## Estructura de un dataframe
 Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
+
+
 `import org.apache.spark.sql.types._
 val myDataSchema = StructType(
     Array(
