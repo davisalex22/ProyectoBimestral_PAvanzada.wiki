@@ -33,6 +33,20 @@ El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y uti
 
 * **Nuevos productos y servicios.**  Con la capacidad de medir las necesidades de los clientes y la satisfacción a través de análisis viene el poder de dar a los clientes lo que quieren. Con la analítica de Big Data, más empresas están creando nuevos productos para satisfacer las necesidades de los clientes.
 
+<H2 align="center">Scala</H2>
+
+Es un lenguaje de programación multi-paradigma y type-safe (algo que a mi parecer tiene muchos beneficios), combinando la programación orientada a objetos y la funcional en un lenguaje conciso y de alto nivel.
+Siendo una developer que desarrolla en Java, el conocimiento que he adquirido sobre la JVM tanto de sus bondades como de su demasía me permitió ver en Scala una ventaja más que es el uso de la JVM y la combinación de librerías de Java con Scala, dejándome de ese modo tomar lo mejor de ambos mundos, no sólo de ambos lenguajes, sino también de 2 paradigmas.
+
+* **Scala es orientado a objetos**
+Scala es puramente orientado a objetos en el sentido de que todo “valor” es un “objeto”. Los tipos y el comportamiento de objetos está definido por classes y traits; es posible hacer herencia tradicional o múltiple haciendo subclassing extendiendo a otra clase y a través de composición basada en mixin. Polimorfismo, encapsulamiento, abstracción, recolección de basura y demás características de la programación orientada a objetos son totalmente soportados, pero con un toque más elegante, seguro y fácil de implementar.
+
+* **Scala es funcional**
+A pesar de que el paradigma funcional fue mayormente usado en el sector de investigación y la academia y no para la industria, actualmente a la programación funcional se le ha tomado interés en varios lenguajes de programación, pues parte de sus características han tomado valor en la solución de problemas actuales.
+
+
+
+
 ## Estructura de un dataframe
 Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
 
