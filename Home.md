@@ -79,31 +79,16 @@ Apache Zeppelin es una más que buena solución para poder implimentar visualiza
 * Interfaz sobre Bootstrap y AngularJS: Visualmente es muy agradable y tiene una facilidad para poder adecuarlo todavía más a nuestras preferencias, aunque, los usuarios que lo visualizen también podrán hacer los cambios que requieran para adecuarlo todavía más.
 
 ## Estructura de un dataframe
-Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
-## Estructura de un dataframe
-Primeramente, para una mayor facilidad de lectura de datos, nosotros previamente definimos el esquema de nuestro dataframe.
+Para un mejor manejo y tratamiento de la información es necesario en un inicio una estructura, como se muestra a continuación:
 <pre>
 <code>
 import org.apache.spark.sql.types._
 val myDataSchema = StructType(
     Array(
-        StructField("id_persona", DecimalType(26, 0), true), 
-        StructField("anio", IntegerType, true), 
-        StructField("mes", IntegerType, true), 
-        StructField("provincia", IntegerType, true), 
-        StructField("canton", IntegerType, true), 
-        StructField("area", StringType, true), 
-        StructField("genero", StringType, true), 
-        StructField("edad", IntegerType, true), 
-        StructField("estado_civil", StringType, true), 
-        StructField("nivel_de_instruccion", StringType, true), 
-        StructField("etnia", StringType, true), 
-        StructField("ingreso_laboral", IntegerType, true), 
-        StructField("condicion_actividad", StringType, true), 
-        StructField("sectorizacion", StringType, true), 
-        StructField("grupo_ocupacion", StringType, true), 
-        StructField("rama_actividad", StringType, true), 
-        StructField("factor_expansion", DoubleType, true)
+        StructField("dato1", DecimalType(10, 0), true), 
+        StructField("dato2", IntegerType, true),    
+        StructField("dato3", StringType, true), 
+        StructField("dato4", DoubleType, true)
     ));
 </code>
 </pre>
