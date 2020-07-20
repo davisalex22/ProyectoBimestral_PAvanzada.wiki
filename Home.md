@@ -132,13 +132,13 @@ Ejemplos:
 	data.columns
 </pre>
 </code>
-2.	Seleccionar una columna y obtener una objeto columna (Column)
+ 2.	Seleccionar una columna y obtener una objeto columna (Column)
 <pre>
 <code>
 	data.col("ingreso_laboral")
 </pre>
 </code>
-3.	Duplicar el ingreso por actividades laborales
+3. 	Duplicar el ingreso por actividades laborales
 <pre>
 <code>
 data.select(col("ingreso_laboral") * 2).show(2)
