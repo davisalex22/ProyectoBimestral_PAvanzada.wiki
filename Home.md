@@ -68,6 +68,29 @@ Apache Zeppelin es una más que buena solución para poder implimentar visualiza
 * Máxima Simplicidad: Permite, de una forma muy intuitiva, manejar conexiones de datos, rápidas, con fuentes de datos en Hive, HBae, etc… o SQL más tradicional como PostgreSQL o MySQL. Para entonces contruir aplicaciones muy rápidamente, visualmente y que poder compartirlas rápidamente.
 * Diagnóstico del lenguaje: Gracias a una gran disponibilidad de plugins o interpreter, podremos hacer múltiples acoplaciones que bvan a hacer más grande nuestra solución.
 * Interfaz sobre Bootstrap y AngularJS: Visualmente es muy agradable y tiene una facilidad para poder adecuarlo todavía más a nuestras preferencias, aunque, los usuarios que lo visualizen también podrán hacer los cambios que requieran para adecuarlo todavía más.
+
+##  **Vizualización de datos**
+
+
+La visualización de datos es la representación gráfica de información y datos. Al utilizar elementos visuales como cuadros, gráficos y mapas, las herramientas de visualización de datos proporcionan una manera accesible de ver y comprender tendencias, valores atípicos y patrones en los datos.
+
+En el mundo del big data, las herramientas y tecnologías de visualización de datos son esenciales para analizar grandes cantidades de información y tomar decisiones basadas en los datos.
+
+### **Sus beneficios **
+
+A medida que la "era del big data" entra en pleno apogeo, la visualización es una herramienta cada vez más importante para darle sentido a las billones de filas de datos que se generan cada día. La visualización de datos ayuda a contar historias seleccionando los datos en una forma más fácil de entender, destacando las tendencias y los valores atípicos. Una buena visualización cuenta una historia, eliminando el ruido de los datos y resaltando la información útil.
+
+Sin embargo, no es tan simple como adornar un gráfico para que se vea mejor o pegar la parte "informativa" de una infografía. La visualización eficaz de datos es un delicado equilibrio entre forma y función. La gráfica más simple podría ser demasiado aburrida para captar la atención del público o lograr que diga algo importante; la visualización más sorprendente podría fallar por completo a la hora de transmitir el mensaje correcto o podría decir mucho. Los datos y los elementos visuales deben trabajar juntos, y hay algo de arte en combinar un gran análisis con una gran narración.
+
+### **Tipos de visualizaciones**
+* Cuadros
+* Tablas
+* Gráficos
+* Mapas
+* Infografía
+* Dashboards
+
+
 ### Bibliografía
 * Oracle. (2020). Qué es Big data. Obtenido de https://www.oracle.com/mx/big-data/what-is-big-data.html
 * Universidad de Barcelona. (s.f.). Análsis Exploratorio de Datos. Obtenido de http://www.ub.edu/aplica_infor/spss/cap2-3.htm
