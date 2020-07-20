@@ -174,7 +174,7 @@ val estCivil = data.withColumnRenamed("estado_civil", "estadoCivil")
 data2.select("estadoCivil").distinct.show
 </pre>
 </code>
-**Un DataFrame es inmutable**, es decir no puede cambiar un valor, es por ello, que la acción anterior genera una nuevo DataFrame que en este caso se llama data2 y la segunda sentencia se utiliza para mostrar que en realidad se hizo el cambio.
+* **Un DataFrame es inmutable**, es decir no puede cambiar un valor, es por ello, que la acción anterior genera una nuevo DataFrame que en este caso se llama data2 y la segunda sentencia se utiliza para mostrar que en realidad se hizo el cambio.
 
 
 Para agregar columnas se puede utilzar la sentencia que ya se usó anteriormente, aquí el ejemplo adaptada para el DataFrame data2:
