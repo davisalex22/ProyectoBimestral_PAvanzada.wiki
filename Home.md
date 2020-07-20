@@ -92,6 +92,7 @@ val myDataSchema = StructType(
     ));
 </code>
 </pre>
+A continuación se muestra como se haría una lectura de datos desde un archivo csv.
 <pre>
 <code>
 val data = spark
@@ -102,7 +103,6 @@ val data = spark
 	  .csv("/home/davisalex22/Datos_ENEMDU_PEA_v2.csv")
 </code>
 </pre>
-
 
 ##  **Vizualización de datos**
 
