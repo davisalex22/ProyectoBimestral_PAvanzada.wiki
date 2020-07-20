@@ -35,6 +35,7 @@ El análisis de Big Data ayuda a las organizaciones a aprovechar sus datos y uti
 
 <H2 align="center">Scala</H2>
 
+<div align="center"><img src="https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/Scala_logo.png" width="400" height="200"></div>
 Es un lenguaje de programación multi-paradigma y type-safe (algo que a mi parecer tiene muchos beneficios), combinando la programación orientada a objetos y la funcional en un lenguaje conciso y de alto nivel.
 Siendo una developer que desarrolla en Java, el conocimiento que he adquirido sobre la JVM tanto de sus bondades como de su demasía me permitió ver en Scala una ventaja más que es el uso de la JVM y la combinación de librerías de Java con Scala, dejándome de ese modo tomar lo mejor de ambos mundos, no sólo de ambos lenguajes, sino también de 2 paradigmas.
 
