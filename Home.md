@@ -93,7 +93,7 @@ val myDataSchema = StructType(
     ));
 </code>
 </pre>
-A continuación se muestra como se haría una lectura de datos desde un archivo csv.
+Con ello procedemos con la la lectura de nuestro archivo en texto plano como es el caso de un txt, csv, entre otros.
 <pre>
 <code>
 val data = spark
@@ -104,6 +104,48 @@ val data = spark
 	  .csv("/home/davisalex22/Datos_ENEMDU_PEA_v2.csv")
 </code>
 </pre>
+## Transformaciones, Acciones y evaluación diferida
+
+Las operaciones de Spark en un DataFrame (datos distribuidos) se pueden clasificar en dos tipos: transformaciones y acciones.
+
+# Transformaciones
+Lopez (2020) afirma que
+
+Transformar un DataFrame en un nuevo DataFrame, sin alterar los datos originales ya que estos son inmutables. En pocas palabras, algunas operaciones, tales como select() y filter() no cambian el DataFrame original, en su lugar, devuelven los resultados de la operación como un nuevo DataFrame.
+Todas las transformaciones son evaluadas de forma diferida, es decir, sus resultados no se calculan inmediatamente, sino que se registran en un objeto, denominado lineage, que es un grafo, que permite a spark optimizar su ejecución, gracias a un plan de ejecución que reorganiza ciertas transformaciones, fusiona u optimiza otras
+
+# Acciones
+
+Una acción dispara la evaluación diferida de todas las transformaciones
+
+<div align="center"><img src="https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/tabla_acciones.png" width="400" height="200"></div>
+
+# Columnas y expresiones
+
+Un DataFrame de spark posee columnas y filas, que conceptualmente son similares a una tabla de un motor de base de datos.
+
+
+Ejemplos:
+1. Mostrar todas las columnas
+<pre>
+<code>
+	data.columns
+</pre>
+</code>
+2.	Seleccionar una columna y obtener una objeto columna (Column)
+<pre>
+<code>
+	data.col("ingreso_laboral")
+</pre>
+</code>
+3.	Duplicar el ingreso por actividades laborales
+<pre>
+<code>
+data.select(col("ingreso_laboral") * 2).show(2)
+</pre>
+</code>
+
+Dentro Apache Spark las columnas de un DataFrame son como objetos que poseen métodos y como tales es posible manipular los valores de las columnas con expresiones o una serie de cálculos matemáticos.
 
 ##  **Vizualización de datos**
 
