@@ -188,6 +188,10 @@ data3.show
 
 ##  **MariaDB**
 
+MariaDB es un sistema gestor de bases de datos (SGBD), es decir, un conjunto de programas que permiten modificar, almacenar, y extraer información de una base de datos. Disponiendo de otro tipo de funcionalidades como la administracion de usuarios, y recuperación de la información si el sistema se corrompe, entre otras.
+
+MariaDB surge a raíz de la compra, de la compañia desarrolladora de otro (SGBD) llamado MySQL, por la empresa Sun Microsystems. El desarrollador original, decide tomar el código fuente original de MySQL y genera un derivado con mejoras y cambios a los que llama MariaDB. Permiendo así la existencia de una versión de este producto con licencia GPL (General Public License).
+
 ##  **Vizualización de datos**
 
 
