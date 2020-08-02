@@ -184,12 +184,16 @@ val data3 = data2.withColumn("MayorSMV", (expr("ingreso_laboral > 400")))
 data3.show
 </pre>
 </code>
+
 ## **¿Qué es SQL?**
+
 Ramos (2018)
+
+
 El Lenguaje de Consulta Estructurado popularmente conocido por sus siglas en inglés como SQL, es un tipo de lenguaje de programación que ayuda a solucionar problemas específicos o relacionados con la definición, manipulación e integridad de la información representada por los datos que se almacenan en las bases de datos.
 Algunos aspectos de SQL están basados en el cálculo relacional, algunos en el álgebra relacional que provienen del modelo relacional y otros a ninguno de los dos, sino que son parte de SQL.
 
-# **SQL posee comandos referentes**
+### **SQL posee comandos referentes**
 
 Un lenguaje de definición de datos o DDL en inglés, que permite:
 * La creación de la estructura o esquema de base de datos.
