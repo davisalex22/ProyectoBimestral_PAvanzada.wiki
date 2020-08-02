@@ -186,11 +186,25 @@ data3.show
 </code>
 
 
-##  **MariaDB**
+##  **¿Que es MariaDB?**
 
 MariaDB es un sistema gestor de bases de datos (SGBD), es decir, un conjunto de programas que permiten modificar, almacenar, y extraer información de una base de datos. Disponiendo de otro tipo de funcionalidades como la administracion de usuarios, y recuperación de la información si el sistema se corrompe, entre otras.
 
 MariaDB surge a raíz de la compra, de la compañia desarrolladora de otro (SGBD) llamado MySQL, por la empresa Sun Microsystems. El desarrollador original, decide tomar el código fuente original de MySQL y genera un derivado con mejoras y cambios a los que llama MariaDB. Permiendo así la existencia de una versión de este producto con licencia GPL (General Public License).
+
+##  **Utilidad de MariaDB**
+
+La utilidad empresarial proviene de la capacidad del sistema de gestión para manejar información relacional (temas o propósitos relacionados entre sí) multiusuario (diversos usuarios utilizando el sistema simultáneamente) y multihilo (desde diversos procesadores).
+
+Es un sistema que permite, por ejemplo, llevar los registros de los empleados, las listas de posibles clientes y proveedores, en una base de datos rápida, segura y potente.
+
+Ahora bien: MariaDB es un sustituto de MySQL que incorpora las funcionalidades propias de MySQL e incluye otras mejoras, como la incorporación de nuevos motores de almacenamiento mucho más eficientes:
+
+* Aria y XtraDB, desarrollados para ser los sustitutos de MyISAM e InnoDB respectivamente. Permiten ejecutar consultas más complejas y almacenarlas en caché y no en disco duro.
+* FederatedX, para reemplazar a Federated.
+* OQGRAPH, para que el sistema de base de datos soporte el uso de jerarquías de estructuras y graphs complejos.
+* SphinxSE , para hacer búsquedas de texto bajo Sphinx.
+* Cassandra Storage Engine, para acceder a un clúster de datos. Este motor se debe activar por separado, porque no viene instalado por defecto.
 
 ##  **Vizualización de datos**
 
