@@ -267,6 +267,8 @@ Sin embargo, no es tan simple como adornar un gráfico para que se vea mejor o p
 * Sena, M. (2018). Comenzar con Scala. Obtenido de https://medium.com/techwomenc/comenzar-con-scala-6067ea0f358d
 * Lopez, J. (2020). Transformaciones, Acciones y evaluación diferida. Recuperado de. https://gist.github.com/jorgaf/7a1e91616f7b9e947a425554cb4a5303
 * Ramos, P. (2018). Qué es y para qué sirve SQL. Recuperado de. https://styde.net/que-es-y-para-que-sirve-sql/
+* Interamericana de Cómputos S.A. (2017). ¿Qué es MariaDB? Obtenido de https://www.incosa.com.uy/blog/que-es-mariadb/
+
 
 
 
