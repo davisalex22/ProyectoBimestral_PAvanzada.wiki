@@ -184,9 +184,35 @@ val data3 = data2.withColumn("MayorSMV", (expr("ingreso_laboral > 400")))
 data3.show
 </pre>
 </code>
+## **¿Qué es SQL?**
+Ramos (2018)
+El Lenguaje de Consulta Estructurado popularmente conocido por sus siglas en inglés como SQL, es un tipo de lenguaje de programación que ayuda a solucionar problemas específicos o relacionados con la definición, manipulación e integridad de la información representada por los datos que se almacenan en las bases de datos.
+Algunos aspectos de SQL están basados en el cálculo relacional, algunos en el álgebra relacional que provienen del modelo relacional y otros a ninguno de los dos, sino que son parte de SQL.
+
+# **SQL posee comandos referentes**
+
+Un lenguaje de definición de datos o DDL en inglés, que permite:
+* La creación de la estructura o esquema de base de datos.
+* La modificación de dicha estructura.
+* Un lenguaje de manipulación de datos o DML en inglés, que hace posible:
+* La inserción de datos en tablas.
+* Las consultas sobre los datos de estas tablas.
+* La actualización de los datos contenidos en estas tablas.
+* La eliminación de los registros de estas tablas.
+* Peticiones de información más complejas que incluyen JOINs y subconsultas.
+* Integridad: el DDL incluye también comandos para especificar las restricciones de integridad que el DBMS debe hacer cumplir.
+* Definición de vistas o tablas derivadas.
+* Funciones de agrupamiento: que permiten hacer cálculos de resúmenes.
+* Control de Transacciones: como unidad de trabajo lógica, unidad de recuperación y mecanismo de concurrencia.
+* Autorización: incluye comandos para otorgar los privilegios de acceso a las tablas, vistas y otros elementos de base de datos.
+* SQL incorporado y dinámico: esto quiere decir que se puede incorporar comandos SQL en lenguajes de programación como C++, PHP, Java, etc.
 
 
-##  **¿Que es MariaDB?**
+
+
+
+
+##  **¿Qué es MariaDB?**
 
 MariaDB es un sistema gestor de bases de datos (SGBD), es decir, un conjunto de programas que permiten modificar, almacenar, y extraer información de una base de datos. Disponiendo de otro tipo de funcionalidades como la administracion de usuarios, y recuperación de la información si el sistema se corrompe, entre otras.
 
@@ -240,6 +266,7 @@ Sin embargo, no es tan simple como adornar un gráfico para que se vea mejor o p
 * Vivas, J. (2017). Apache Zeppelin, analítica rápida y simple para nuestras aplicaciones. https://www.theninjacto.xyz/Apache-Zeppelin-analitica-para-nuestras-aplicaciones/.
 * Sena, M. (2018). Comenzar con Scala. Obtenido de https://medium.com/techwomenc/comenzar-con-scala-6067ea0f358d
 * Lopez, J. (2020). Transformaciones, Acciones y evaluación diferida. Recuperado de. https://gist.github.com/jorgaf/7a1e91616f7b9e947a425554cb4a5303
+* Ramos, P. (2018). Qué es y para qué sirve SQL. Recuperado de. https://styde.net/que-es-y-para-que-sirve-sql/
 
 
 
