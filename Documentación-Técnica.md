@@ -1,1 +1,1 @@
-<div align="center"><img src="https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/2020-08-03_093317.png" width="1500" height="8500"></div>
+<div align="center"><img src="https://github.com/davisalex22/ProyectoBimestral_PAvanzada/blob/master/Images/2020-08-03_093317.png" width="1678" height="8100"></div>
